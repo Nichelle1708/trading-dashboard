@@ -1,0 +1,176 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar {
+  width: 240px;
+  background: #111827;
+  color: white;
+  padding: 30px 20px;
+}
+
+.sidebar h2 {
+  font-size: 25px;
+  margin-bottom: 45px;
+  color: #38bdf8;
+}
+
+.sidebar nav p {
+  padding: 14px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  color: #cbd5e1;
+  cursor: pointer;
+}
+
+.sidebar nav p:hover,
+.sidebar nav .active {
+  background: #263449;
+  color: white;
+}
+
+.main-content {
+  flex: 1;
+  padding: 35px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+header h1 {
+  font-size: 30px;
+  color: #111827;
+}
+
+header p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+header button {
+  background: #0f766e;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+header button:hover {
+  background: #115e59;
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.card p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  color: #111827;
+  font-size: 25px;
+}
+
+.holdings-section {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  min-height: 220px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.holdings-section h2 {
+  color: #111827;
+  margin-bottom: 20px;
+}
+
+.holdings-section p {
+  color: #64748b;
+}
+
+.holdings-section {
+  overflow-x: auto;
+}
+
+.holdings-section table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 12px 0;
+  text-align: left;
+}
+
+.holdings-section th,
+.holdings-section td {
+  padding: 16px 20px;
+  white-space: nowrap;
+}
+
+.holdings-section th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.holdings-section td {
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 14px;
+}
+
+.holdings-section tbody tr:hover {
+  background: #f8fafc;
+}
+
+.holdings-section .profit {
+  color: #059669;
+  font-weight: 600;
+}
+
+.holdings-section .loss {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+@media (max-width: 800px) {
+  .summary-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    width: 180px;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+}
