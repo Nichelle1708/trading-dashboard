@@ -47,3 +47,6 @@ frontend/**/dist/
 
 # Mac files
 .DS_Store
+
+# IntelliJ run configs (contain Kite API secret)
+.run/
